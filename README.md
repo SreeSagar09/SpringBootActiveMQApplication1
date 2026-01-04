@@ -1,0 +1,1 @@
+A simple activeMQ producer and consumer spring boot application:

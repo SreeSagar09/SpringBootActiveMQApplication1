@@ -1,0 +1,22 @@
+A simple activeMQ producer and consumer spring boot application:
+Programs:
+* SpringBootActiveMQApplication1Application.java
+* AppController.java
+* ActiveMQMessageConsumerService.java
+* ActiveMQMessageConsumerServiceImpl.java
+* ActiveMQMessageProducerService.java
+* ActiveMQMessageProducerServiceImpl.java
+Notes:
+* The JmsTemplate class is used to communicate with messaging server.
+* The @JmsListener annotation is used to marks a method to be the target of a JMS message listener on the specified destination
+* The 'spring.activemq.broker-url' is used to configure the activeMQ broker url.
+* The 'spring.activemq.user' is used to configure the username.
+* The 'spring.activemq.password' is used to configure the password.
+Output:
+Web console url: http://localhost:8161/
+
+Hai, this is sree sagar -1
+Hai, this is sree sagar -2
+Hai, this is sree sagar -3
+Hai, this is sree sagar -4
+Hai, this is sree sagar -5
